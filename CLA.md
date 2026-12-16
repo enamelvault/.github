@@ -5,8 +5,8 @@ Version 1.0. Based on the Apache Software Foundation Individual CLA.
 Thank you for contributing to a project maintained by **Enamel Vault LLC** ("we", "us"). This
 agreement makes clear what rights you grant in your contributions. You keep the copyright in your
 contributions; this is a license, not an assignment. By signing (through the CLA bot on your pull
-request) you accept these terms for your present and future contributions to any repository under
-`github.com/aayushpokhrel1`.
+request) you accept these terms for your present and future contributions to any open-source repository
+of Enamel Vault LLC under `github.com/enamelvault`.
 
 **1. Definitions.** "You" means the individual who signs. "Contribution" means any original work of
 authorship, including changes or additions to existing work, that you submit to us for inclusion in

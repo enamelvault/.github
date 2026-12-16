@@ -35,4 +35,4 @@ These tools are built **for** Claude Code. They are not made, endorsed or suppor
 them.
 
 To ask for permission, open an issue on
-[doko-stack](https://github.com/aayushpokhrel1/doko-stack/issues).
+[doko-stack](https://github.com/enamelvault/doko-stack/issues).

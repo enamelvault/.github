@@ -1,7 +1,8 @@
 # Contributing
 
-Thanks for wanting to help. This covers every repository under `aayushpokhrel1` that does not have
-its own `CONTRIBUTING.md`.
+Thanks for wanting to help. This covers the Doko repositories under `enamelvault`: doko-stack,
+delegation-pipeline, knowledge-pipeline, Design-Pipeline, wipboard and continuation-pipeline.
+Other repositories here take outside contributions only if their own README says so.
 
 ## Before your first pull request: sign the CLA
 

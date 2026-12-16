@@ -1,8 +1,8 @@
 # Security policy
 
-This policy covers every repository under `aayushpokhrel1` that does not have its own
-`SECURITY.md`: doko-stack, delegation-pipeline, knowledge-pipeline, design-pipeline, wipboard and
-continuation-pipeline. They are maintained by Enamel Vault LLC.
+This policy covers every repository of Enamel Vault LLC under `enamelvault` that does not have
+its own `SECURITY.md`. The data-handling table below is about the Doko tools: doko-stack,
+delegation-pipeline, knowledge-pipeline, Design-Pipeline, wipboard and continuation-pipeline.
 
 ## Reporting a vulnerability
 
@@ -31,7 +31,7 @@ What does leave your machine, and only when you run the command that does it:
 | knowledge-pipeline, design-pipeline | Nothing by themselves | Some optional third-party skills they name can call outside APIs with your keys; each skill's README says which |
 
 Do not delegate work in a repository whose files you would not send to that provider. Read
-delegation-pipeline's [PRIVACY.md](https://github.com/aayushpokhrel1/delegation-pipeline/blob/master/PRIVACY.md)
+delegation-pipeline's [PRIVACY.md](https://github.com/enamelvault/delegation-pipeline/blob/master/PRIVACY.md)
 for the full detail.
 
 API keys stay on your machine, in environment variables or `~/.claude/delegate.config.json`. Never
